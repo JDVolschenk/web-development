@@ -1,0 +1,79 @@
+body {
+    background-image: url('sketchBoxBackground.png');
+    background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+}
+.sketchboxheading {
+    color: #FCECDD;
+    font-family: monospace;
+    font-size: 30px;
+}
+#grid-container {
+    background-color: #F3E2D4;
+    border: 4px dotted #EB5B00;
+    padding: 0px;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr  1fr 1fr 1fr 1fr  ;
+    gap: 0px;
+}
+.grid-items {
+    padding: 4px;
+  
+}
+#buttons-container {
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+}
+#button1 {
+    color: black;
+    background-color: #7A7A73;
+    width: 150px;
+    height: 100px;
+    font-size: 20px;
+    font-family: monospace;
+}
+#button2 {
+    font-size: 20px;
+    font-family: monospace;
+    color: white;
+    background-color: #7A7A73;
+    width: 150px;
+    height: 100px;
+    }
+    #button3 {
+        font-size: 20px;
+    font-family: monospace;
+        color: black;
+        background-color: #7A7A73;
+        width: 150px;
+    height: 100px;
+        }
+#button4 {
+    font-size: 20px;
+    font-family: monospace;
+    color: white;
+    background-color: #7A7A73;
+    width: 150px;
+    height: 100px;
+}
+#button5 {
+    font-size: 20px;
+    font-family: monospace;
+    color: black;
+    background-color: #7A7A73;
+    width: 150px;
+    height: 100px;
+}
+#clearButton {
+    font-size: 20px;
+    font-family: monospace;
+    background-color: red;
+    color: black;
+}
