@@ -37,7 +37,7 @@ function calculator() {
             if (displayResults.innerText === "") return;
             
             if (operator && !waitingForSecondNumber) {
-                // If there's already an operator and numbers, calculate intermediate result
+                
                 calculateResult();
             }
             
