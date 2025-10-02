@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="device=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+<body>
+   <main id="main-doc">
+
+<nav id="navbar">
+<header>
+<p>Linux CLI</p>
+  </header>
+  <a href="#Essentials" class="nav-link">Essentials</a>
+  <a href="#File_Operations" class="nav-link">File Operations</a>
+<a href="#System_and_Process" class="nav-link">System and Process</a>
+<a href="#Text_Processing" class="nav-link">Text Processing</a>
+<a href="#Networking" class="nav-link">Networking</a>
+</nav>
+
+
+
+
+
+
+
+
+     <section class="main-section" id="Essentials">
+<header>Essentials</header>
+<p><code>ls = List directory contents.
+Shows files and folders in the current directory. Like opening a folder in a file manager.</code> </p>
+<p><code>cd = Change Directory
+Moves you to a different folder. cd /home takes you to the home directory.</code></p>
+<p><code>pwd =  Print Working Directory
+Shows your current location in the file system. Tells you exactly where you are.</code></p>
+<p><code>mkdir =  Make Directory
+Creates new folders. mkdir photos creates a folder called "photos".</code></p>
+<p><code>rmdir = Remove Directory
+Deletes empty folders only. Won't work if the folder has files in it.</code></p>
+<p><code>cp = Copy
+Makes copies of files or folders. </code></p>
+<p><code>mv = Move
+Moves files/folders to new locations OR renames them. mv old.txt new.txt renames the file.</code></p>
+<p><code>rm = Remove
+Deletes files permanently.</code></p>
+<p><code>touch = Touch
+Creates empty files or updates timestamps. touch notes.txt creates a blank text file.</code></p>
+<p><code>cat = Concatenate
+Displays entire file contents on screen. Good for viewing short text files.</code></p>
+<p><code>less = Less
+Views large files page by page. You can scroll up/down, search, and quit easily.</code></p>
+<p><code>head = Head
+Shows first 10 lines of a file. </code></p>
+<p><code>tail = Tail
+Shows last 10 lines of a file. Great for viewing recent log entries.</code></p>
+<p><code>man = Manual
+Shows detailed help pages for commands. man ls explains everything about the ls command.</code></p>
+<p><code>help = Help
+Shows brief help for built-in commands. Quicker than man pages.</code></p>
+<p><code>which = Which
+Shows the full path of a command. which python tells you where Python is installed.</code></p>
+<p><code>type = Type
+Shows what kind of command something is (built-in, alias, or external program).</code></p>
+
+
+
+</section>
+<section class="main-section" id="File_Operations">
+<header>File Operations</header>
+<p><code>find = Find
+Searches for files and folders by name, size, date, etc. Very powerful search tool.</code></p>
+<p><code>locate = Locate
+Quickly finds files by name using a pre-built database. Faster than find for simple searches.</code></p>
+<p><code>grep = Global Regular Expression Print
+Searches for text inside files. grep "error" log.txt finds all lines containing "error".</code></p>
+<p><code>sort =  Sort
+Arranges lines in files alphabetically or numerically. Can sort lists, data, etc.</code></p>
+<p><code>uniq = Unique
+Removes duplicate lines from sorted data. Often used with sort command.</code></p>
+<p><code>chmod = Change Mode
+Changes file permissions (who can read, write, execute). chmod 755 script.sh makes it executable.</code></p>
+<p><code>chown = Change Owner
+Changes who owns a file or folder. Usually requires admin privileges.</code></p>
+<p><code>ln = Link
+Creates shortcuts (links) to files. Like desktop shortcuts in Windows.</code></p>
+<p><code>tar = Tape Archive
+Creates or extracts archive files. Bundles multiple files into one .tar file.</code></p>
+<p><code>gzip = GNU Zip
+Compresses files to save space. Makes files smaller for storage or transfer.</code></p>
+<p><code>zip = Zip
+Creates .zip archives like Windows. More universally compatible than tar.</code></p>
+
+
+
+
+
+</section>
+<section class="main-section" id="System_and_Process">
+<header>System and Process</header>
+<p><code>ps = Process Status
+Shows running programs/processes. Like Task Manager in Windows.</code></p>
+<p><code>top = Top
+Live view of running processes, CPU usage, memory usage. Updates in real-time.</code></p>
+<p><code>htop = Human-friendly Top
+Enhanced version of top with colors, mouse support, and better interface.</code></p>
+<p><code>kill =  Kill
+Terminates running processes. kill 1234 stops the process with ID 1234.</code></p>
+<p><code>jobs = Jobs
+Shows programs you've started in the background from current terminal.</code></p>
+<p><code>df = Disk Free
+Shows disk space usage for all mounted drives/partitions.</code></p>
+<p><code>du = Disk Usage
+Shows how much space files and folders are using. du -h makes it human-readable.</code></p>
+<p><code>free = Free
+Displays memory (RAM) usage - how much is used and available.</code></p>
+<p><code>uptime = Uptime
+Shows how long the system has been running and current load.</code></p>
+<p><code>who = Who
+Shows which users are currently logged into the system.</code></p>
+<p><code>w = W
+Enhanced version of who - shows users and what they're doing.</code></p>
+<p><code>id = ID
+Shows your user ID, group memberships, and permissions.</code></p>
+<p><code>sudo = Super User Do
+Runs commands as administrator/root. sudo apt update runs update as admin.</code></p>
+
+
+
+
+</section>
+<section class="main-section" id="Text_Processing">
+<header>Text Processing</header>
+<p><code>sed =  Stream Editor
+Edits text using patterns. Can find/replace text across files automatically.</code></p>
+<p><code>awk = AWK
+Programming language for text processing. Excellent for working with columns of data.</code></p>
+<p><code>cut = Cut
+Extracts specific columns or characters from text. Like Excel's text-to-columns feature.</code></p>
+<p><code>tr = Translate
+Replaces or deletes characters. tr 'a-z' 'A-Z' converts lowercase to uppercase.</code></p>
+<p><code>wc = Word Count
+Counts lines, words, and characters in files. wc -l file.txt counts lines.</code></p>
+<p><code>diff = Difference
+Compares two files and shows differences. Like "track changes" in Word.</code></p>
+<p><code>comm = Common
+Compares two sorted files line by line, showing unique and common lines.</code></p>
+
+
+
+
+</section>
+<section class="main-section" id="Networking">
+<header>Networking</header>
+<ul>
+<li><code>ping = Ping
+Tests network connectivity to other computers. ping google.com tests internet connection.</code></li>
+<li><code>wget = Web Get
+Downloads files from the internet via URLs. Works in background.</code></li>
+<li><code>curl = Client URL
+Downloads web content or tests APIs. More versatile than wget.</code></li>
+<li><code>ssh = Secure Shell
+Connects to remote computers securely over the network. Like remote desktop but text-based.</code></li>
+<li><code>scp = Secure Copy
+Copies files between computers over the network securely.</code></li>
+<li><code>netstat = Network Statistics
+Shows network connections, listening ports, and routing tables.</code></li>
+<li><code>ss = Socket Statistics
+Modern replacement for netstat. Shows network socket information.</code></li>
+<li><code>lsof = List Open Files
+Shows which files are being used by which programs. Includes network connections.</code></li>
+</ul>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</main>
+
+   </body>
+   </html>
