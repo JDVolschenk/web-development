@@ -1,0 +1,75 @@
+OCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="device=device-width">
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+<u><h1 id="title">Digital Habits</h1></u>
+<p id="description">Bad digital habits can cause a range of problems to mental and physical health. It can lead to disruptive sleep cycles, anxiety and depression.</p>
+
+<form id="survey-form">
+<label for="name" id="name-label">Name:</label>
+<input id="name" type="text" placeholder="Enter your name" required>
+
+<label for="number" id="number-label">Age:</label>
+<input id="number" type="number" min="4" max="99" placeholder="Age">
+
+<label for="email" id="email-label">E-mail:</label>
+<input id="email" type="email" placeholder="Enter your email" required>
+
+<p>Do you instantly check your phone when you wake up?</p>
+<select id="dropdown">
+  <option value=""></option>
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+<p>Do you use your device during meals?</p>
+<select id="dropdown">
+  <option value=""></option>
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+<p>Do you find yourself distracted by your phone when having conversations?</p>
+<select id="dropdown">
+  <option value=""></option>
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+
+<label for="manageNotifications">How do you manage your phone notifications?</label>
+<input type="radio" id="manageNotifications"name="manage-notifications"value="turned-on">I keep most notifications turned on
+</button>
+<input type="radio" id="manageNotifications2"name="manage-notifications" value="only-essentials">I only allow essential notifications
+</button>
+<legend class="social-media-legend">Which social media platform do you use the most?</legend>
+
+<fieldset>
+<input type="checkbox" value="Instagram" id="platforms1">
+<label for="platforms1">Instagram</label>
+
+<input type="checkbox" value="Facebook" id="platforms2">
+<label for="platforms2">Facebook</label>
+
+
+<input type="checkbox" value="Youtube" id="platforms3">
+<label for="platforms3">Youtube</label>
+<input type="checkbox" value="TikTok" id="platforms4">
+<label for="platforms4">TikTok</label>
+<input type="checkbox" value="Reddit" id="platforms5">
+<label for="platforms5">Reddit</label>
+<input type="checkbox" value="Discord" id="platforms6">
+<label for="platforms6">Discord</label>
+</fieldset>
+<legend id="comments">What changes would you like to make to improve your relationship with technology?</legend>
+<textarea id="comments"></textarea>
+
+<button id="submit">Submit</button>
+  </form>
+
+
+
+  </body>
+  </html>

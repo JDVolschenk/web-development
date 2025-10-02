@@ -1,0 +1,35 @@
+body {
+    background-color : #456882;
+    font-family: Helvetica;
+    color: #FEF3E2;
+  }
+  
+  #title {
+  display : flex;
+  justify-content: center;
+  opacity : 0.8;
+  color: #FEF3E2;
+  font-family: Helvetica;
+  }
+  
+  #survey-form {
+    padding: 10px;
+    display : grid;
+    justify-content: center;
+    margin: auto;
+    color: #FEF3E2;
+    font-weight: 700;
+    background-color: rgba(204, 204, 204, 0.5);
+    border: solid 1px #000000;
+  }
+  button {
+    background-color: lightblue;
+    margin-top: 10px;
+  }
+  .social-media-legend {
+    margin-top: 10px;
+  }
+  #comments {
+    margin-top: 10px;
+  }
+  
