@@ -1,0 +1,233 @@
+body {
+    background-color: #FCEF91;
+  font-family: "Lato",sans-serif,Roboto;  
+}
+#header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+gap : 50px;
+}
+button {
+    border: solid 2px black;
+    border-radius: 40px;
+    background-image: linear-gradient(90deg,#FFEEA9,#FFEEA9);
+    font-size: 18px;
+    font-weight: 400;
+}
+h1 {
+    padding: 20px;
+    background-color: #FBD288;
+    border: solid 2px #FFFFFF;
+    border-radius: 8px;
+    color: #FCF596;
+    font-weight: 600;
+}
+button:hover {
+    background-color: #FFFFFF;
+    background-image: none;
+}
+.container-one {
+    display: flex;
+    margin-top: 40px;
+    font-size: 14px;
+    margin-right: 500px;
+    justify-content: center;
+}
+.information-text-one {
+background-color : #FFFFFF;
+border-radius: 8px;
+padding: 5px;
+margin-top: 40px;
+margin-left: 20px;
+}
+.information-text-two{
+    margin: 100px;
+    margin-left: 200px;
+    color: #FFFFFF;
+    background-color: #000000;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 15px;
+}
+.information-text-three{
+    padding: 10px;
+margin: 90px;
+margin-right : -200px;
+background-color: #FFFFFF;
+}
+#test-redirect {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    margin-top:50px;
+    margin-left: 140px;
+    margin-right: 140px;
+    background-color: #F8EDED;
+    border-radius: 8px;
+}
+hr {
+   width: max-width;
+   height: 4px;
+    margin-top: 40px;
+    color: #FFFFFF;
+    background-color: #FFFFFF;
+}
+.test-container {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+   padding: 20px;
+   margin-left: 200px;
+   margin-right: 200px;
+   margin-top: 80px;
+    border: solid 8px #FFFFFF;
+    background-color: #B87C4C;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+
+.test-container {
+    background-color: #EDA35A;
+    padding: 150px;
+    border-radius: 10px;
+   max-width: 600px;
+    width: 100%;
+    margin: auto;
+    padding-top: 20px;
+    border-radius: 8px;
+    padding-bottom: 40px;
+}
+.questions {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    font-family: "Lato",sans-serif,"Roboto";
+    font-size: 20px;
+    background-color: #FFFFFF;
+}
+.question-element {
+    border: solid 2px black;
+    margin-left: 10px;
+    background-color: #ED775A;
+    color: #000000;
+    font-weight: 800;
+}
+h2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Lato",sans-serif,"Roboto";
+}
+p {
+    border : solid 2px black;
+    border-radius: 8px;
+}
+#submit {
+    display: flex;
+    justify-self: center;
+    margin-top : 20px;
+    padding: 12px;
+}
+.personality-indicator-container {
+    display : grid;
+    justify-content: center;
+    background-color : grey;
+    border: solid 2px black;
+    max-width: 600px;
+    margin: auto;
+}
+#user-personality-indicator {
+    display: grid; 
+    background-color : #EDA35A ;
+    max-width: 600px;
+    border: solid 2px black;
+    color : black;
+    font-size: 15px;
+    justify-content: center;
+    border-radius: 8px;
+}
+.personality-type {
+    display: grid;
+    background-color: #000000;
+    padding: 100px;
+    margin-left: 500px;
+    margin-right: 500px;
+    font-size: 22px;
+    justify-content: center;
+    color: #FFFFFF;
+    border-radius: 8px;
+}
+h2 {
+    color : #FFFFFF;
+}
+.page-container {
+    display: grid;
+    justify-content: center;
+    margin: auto;
+    border-radius: 8px;
+}
+#personality-information {
+    display: flex;
+    border: solid 2px #FCEF91;
+    background-color: #000000;
+    justify-content: center;
+    padding: 30px;
+}
+.personality-information-text {
+    display: flex; 
+    justify-content: center;
+    background-color: black;
+    color: #FFFFFF;
+    border: solid 2px #FCEF91;
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+personality-information-text-two {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: #FFFFFF;
+    border: solid 2px #FCEF91;
+}
+#personal-result {
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    color: #FFFFFF;
+padding: 50px;
+margin-top: 100px;
+border: solid 2px gold;
+border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
