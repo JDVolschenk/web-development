@@ -1,0 +1,2 @@
+This is an easy, professional product page template.
+Any product advertised is not intended for sale and is used just for display. The pricing on items may not be accurate to actual real-world products.
