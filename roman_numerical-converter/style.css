@@ -1,0 +1,35 @@
+body {
+    background-image: linear-gradient(90deg,rgb(139, 34, 34),#000000);
+  }
+  
+  .input-btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+   margin-top: 50px;
+  }
+  #number {
+    border: solid 3px #000000;
+    background-color: #000000;
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 20px;
+  }
+  #convert-btn {
+    border: solid 3px #000000;
+    background-color: #000000;
+    padding: 20px;
+    font-family: Times New Roman;
+    color: gold;
+    font-weight: 900;
+  }
+  #output {
+    border: solid 3px #FFFFFF;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #FFFFFF;
+    font-size: 20px;
+  }
+  
