@@ -1,0 +1,51 @@
+body {
+    background-color: #A8BBA3;
+    color: #F7F4EA;
+  }
+  
+  .phone-container {
+    display: flex;
+    border: solid 2px black;
+    max-height: 100px;
+    max-width: 280px;
+    margin: auto;
+    justify-content: center;
+    padding-bottom: 400px;
+    background-color: #000000;
+    border-radius: 5px;
+  }
+  #output-screen {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    height: 400px;
+    width: 220px;
+    border-radius: 5px;
+    color: #000000;
+  }
+  #user-input {
+   border: solid 2px #000000;
+  }
+  #buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: -32px;
+    gap: 30px;
+  }
+  #check-btn {
+    background-image : linear-gradient(130deg,#F7F4EA,#000000);
+  }
+  #clear-btn {
+    background-image : linear-gradient(130deg,#F7F4EA,#000000);
+  }
+  #results-div {
+    display: none;
+    max-width: 400px;
+    max-height: 300px;
+    border: solid 4px #000000;
+    margin-top: 30px;
+    background-color: grey;
+    padding: 50px;
+    color: #C6D870;
+    font-weight: 700;
+  }
