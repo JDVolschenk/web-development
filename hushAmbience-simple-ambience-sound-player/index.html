@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+    <title>hush.a</title>
+</head>
+<body>
+    <div class="btn-container">
+    <div class="selection-container">
+        <button class="nature-selection-btn"></button>
+        <button class="white-noise-selection-btn"></button>
+        <button class="adjust-volume-btn"></button>
+        <button class="reset-btn">RESET</button>
+    </div>
+       </div>
+
+    <main id="display-options-container">
+        <button id="select-sound-one">LIGHT RAIN</button>
+        <button id="select-sound-two">CRACKLING FIRE</button>
+        <button id="select-sound-three">HEAVY RAIN STORM</button>
+        <button id="select-sound-four">CRICKETS CHIRPING</button>
+
+    </main>
+
+    <main id="volume-controls">
+<input type="range" id="volume-slider-one" min="0" max="100" value="50">
+<input type="range" id="volume-slider-two" min="0" max="100" value="50">
+<input type="range" id="volume-slider-three" min="0" max="100" value="50">
+<input type="range" id="volume-slider-four" min="0" max="100" value="50">        
+<!--NATURE SOUNDS AUDIO-->
+<audio id="nature-sound-option-one">
+    <source src="light-spring-rain.mp3" type="audio/mpeg">
+</audio>
+<audio id="nature-sound-option-two">
+    <source src="crackling-fire.mp3" type="audio/mpeg">
+</audio>
+<audio id="nature-sound-option-three">
+    <source src="heavy-rain-and-thunder.mp3" type="audio/mpeg">
+</audio>
+<audio id="nature-sound-option-four">
+    <source src="crickets-chirping.mp3" type="audio/mpeg">
+</audio>
+
+<!--WHITE NOISE SOUNDS-->
+<audio id="noise-option-one">
+    <source src="white-noise.mp3" type="audio/mpeg">
+</audio>
+<audio id="noise-option-two">
+    <source src="pink-noise.mp3" type="audio/mpeg">
+</audio>
+
+
+
+    </main>
+
+
+<script src="hush.js"></script>
+    </body>
+</html>
